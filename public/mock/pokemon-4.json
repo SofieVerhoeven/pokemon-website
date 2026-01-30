@@ -1,0 +1,14 @@
+{
+  "id": 4,
+  "name": "pikachu",
+  "sprites": { "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" },
+  "types": [{ "slot": 1, "type": { "name": "electric" } }],
+  "stats": [
+    { "base_stat": 35, "stat": { "name": "hp" } },
+    { "base_stat": 55, "stat": { "name": "attack" } }
+  ],
+  "abilities": [
+    { "ability": { "name": "static" } },
+    { "ability": { "name": "lightning rod", "isHidden": true} }
+  ]
+}

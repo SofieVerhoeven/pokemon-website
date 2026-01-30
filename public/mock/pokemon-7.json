@@ -1,0 +1,13 @@
+{
+  "id": 5,
+  "name": "mew",
+  "sprites": { "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/151.png" },
+  "types": [{ "slot": 1, "type": { "name": "psychic" } }],
+  "stats": [
+    { "base_stat": 100, "stat": { "name": "hp" } },
+    { "base_stat": 100, "stat": { "name": "attack" } }
+  ],
+  "abilities": [
+    { "ability": { "name": "synchronize" } }
+  ]
+}

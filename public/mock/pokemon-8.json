@@ -1,0 +1,15 @@
+{
+  "id": 8,
+  "name": "pidove",
+  "sprites": { "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/519.png" },
+  "types": [{ "slot": 1, "type": { "name": "normal" } }, { "slot": 2, "type": { "name": "flying" } }],
+  "stats": [
+    { "base_stat": 50, "stat": { "name": "hp" } },
+    { "base_stat": 50, "stat": { "name": "attack" } }
+  ],
+  "abilities": [
+    { "ability": { "name": "big pecks" } },
+    { "ability": { "name": "super luck" } },
+    { "ability": { "name": "rivalry" , "isHidden": true} }
+  ]
+}

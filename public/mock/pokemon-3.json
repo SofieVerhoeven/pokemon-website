@@ -1,0 +1,14 @@
+{
+  "id": 3,
+  "name": "squirtle",
+  "sprites": { "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png" },
+  "types": [{ "slot": 1, "type": { "name": "water" } }],
+  "stats": [
+    { "base_stat": 44, "stat": { "name": "hp" } },
+    { "base_stat": 48, "stat": { "name": "attack" } }
+  ],
+  "abilities": [
+    { "ability": { "name": "torrent" } },
+    { "ability": { "name": "rain dish", "isHidden": true}}
+  ]
+}
